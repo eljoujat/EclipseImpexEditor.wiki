@@ -14,11 +14,26 @@ Hybris Impex Editor adds support to Impex language by providing features like:
 
 ## Installation
 
-### Using update eclispe update site  
+### From eclipse marketplace.
+ 
+1. Select Help >  Eclipse Marketplace...
+2. In the search box enter the keyword "hybris" and choose hybris impex editor v1.5.5 and click Install
+
+### Using eclispe update site  
+
+1. Select Help >  Install New Software...
+2. In the Add Site dialog, enter http://eljoujat.github.io/updates/ , and click OK.
+3. Place a checkmark next to Impex, confirm that the  sub-components are all checked, and click Install.
 
 ### Manual installation 
 
-## Using
+1.Got to https://github.com/eljoujat/eclipseimpexeditor/releases .
+2. fetch the latest release jar file .
+3 . Put the file under dropins folder and restart eclipse .
+
+## Usage .
+
+
 
 ### Syntax highlighting
 
