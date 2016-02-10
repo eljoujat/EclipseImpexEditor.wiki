@@ -33,6 +33,23 @@ Hybris Impex Editor adds support to Impex language by providing features like:
 
 ## Usage
 
+### Configure the plugin in eclipse preferences
+
+Search for "Impex" in the settings and you will find the plugin configuraiton page.
+
+It's possible to customize the feel and look of the Impex file:
+
+![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_1.png) 
+
+And you can configure the connection with hybris, to execute and validate the Impex with any running instance of hybris!
+
+![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_2.png) 
+
+### Indexing and updating model
+
+After you configured the URL and credentials for your (local) hybris instance, please index the schema data by right clicking on any impex file and going to the impex plugin submenu > Refresh Model.
+
+
 
 ### Syntax highlighting
 
@@ -56,19 +73,6 @@ The auto-completion is the most liked what the most user look for in any text ed
 ![Preference Snapshot](http://eljoujat.github.io/images/impex/autosuggest.png) 
 
 
-## Preferences Of the plugins: 
-
-I also used the Preferences API to allow customization, to give the more friendly user experience. 
-
-It's possible to customize the feel and look of the Impex file:
-
-![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_1.png) 
-
-And you can configure the connection with hybris, to execute and validate the Impex with any running instance of hybris!
-
-![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_2.png) 
-
-### Indexing and updating model. 
  
 
 ## How to build from code source. 
