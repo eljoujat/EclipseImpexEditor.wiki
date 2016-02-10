@@ -19,11 +19,11 @@ Hybris Impex Editor adds support to Impex language by providing features like:
 1. Select Help >  Eclipse Marketplace...
 2. In the search box enter the keyword "hybris" and choose hybris Impex editor v1.5.5 and click Install
 
-### Using eclispe update site  
+### Using eclipse update site  
 
 1. Select Help >  Install New Software...
 2. In the Add Site dialog, enter http://eljoujat.github.io/updates/ , and click OK.
-3. Place a checkmark next to Impex, confirm that the  sub-components are all checked, and click Install.
+3. Place a check mark next to Impex, confirm that the  sub-components are all checked, and click Install.
 
 ### Manual installation 
 
@@ -65,7 +65,7 @@ Configure the connection with hybris, to execute and validate the Impex with any
 ### Indexing Schema and Validating Impex
 
 After you configured the URL and credentials for your (local) hybris instance, please index the schema data by right clicking on any impex file and going to the **Impex Editor > Refresh Impex Data Model**.
-At this point the impex plugin will cache the schema from your configured hybris instance and you can use the autocomplete. After it its not necessary to have the hybris instance running unless you have a change in your schema and want update it.
+At this point the impex plugin will cache the schema from your configured hybris instance and you can use the auto complete. After it its not necessary to have the hybris instance running unless you have a change in your schema and want update it.
 
 
 
@@ -86,25 +86,21 @@ After :
 
 ### Autocompletion
 
-The auto-completion is the most liked what the most user look for in any text editor since I have stored the data definition, this feature was easy to implement as well: 
+The auto-completion is the most liked what the most user look for in any text editor since I have stored the data definition, this feature was easy to implement as well. The auto complete even recognizes single attributes of each model type you are working on.
 
 ![Preference Snapshot](http://eljoujat.github.io/images/impex/autosuggest.png) 
 
 
  
-
-
-
 ## What next: 
 
-Other features I'm working on are: 
+Features I'm working on are: 
 
-- Validate the impex with error markers.
-- Execute the impex .
-- Hyperlink features to easily locate where an Item is already valued from the same impex .
-- Find usage Features, find all usage for the selected defined and selected item. 
-- Formatting .
-
+- Validate the impex with error markers
+- Execute the impex
+- Hyperlink features to easily locate where an Item is already valued from the same impex
+- Find usage Features, find all usage for the selected defined and selected item
+- Formatting
 
 
 ## Other existing plugins for Hybris
