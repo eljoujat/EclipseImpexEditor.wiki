@@ -39,13 +39,9 @@ Search for "Impex" in the eclipse settings and you will find the plugin configur
 
 Configure the connection with hybris, to execute and validate the Impex with any running instance of hybris. In the back ground the plugin will fetch your hybris models schema one time. The plugin works by using the HAC functionality and you dont need any additional extensions.
 
-**Important: please use no https and no domain mapping for now. If you have your hybris URL configured with https and some custom domain mapping, just use the localhost domain and the right port (e.g. 9001).** First verify you can clearly open the url in the browser and can login with the same credentials you use in the plugin.
+**Important: please use no https and no domain mapping for now. If you have your hybris URL configured with https and some custom domain mapping, just use the localhost domain and the right port (e.g. 9001).** First verify you can clearly open the url in the browser and can login with the same credentials you use in the plugin. Customize the colors for the impex systax as you need them.
 
 ![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_2.png) 
-
-Customize the look and feel of your syntax coloring.
-
-![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_1.png) 
 
 
 
