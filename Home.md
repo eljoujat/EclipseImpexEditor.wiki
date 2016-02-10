@@ -31,6 +31,23 @@ Hybris Impex Editor adds support to Impex language by providing features like:
 2. Fetch all the latest release jar files
 3. Put the file into dropins (e.g. /opt/eclipse/dropins) folder and restart eclipse
 
+
+### Building from Source 
+Finally if you want to contribute or analyze the plugin you can build it from source.
+This project is built using Eclipse Tycho (https://www.eclipse.org/tycho/) and requires at least maven 3.0 (http://maven.apache.org/download.html) to be built via CLI. 
+
+1. fork the code source  `git clone https://github.com/eljoujat/eclipseimpexeditor.git` 
+2. cd eclipseimpexeditor
+3. mvn clean package 
+
+The first run will take quite a while since maven will download all the required dependencies in order to build everything.
+
+In order to use the generated eclipse plugins in Eclipse, you will need m2e (https://www.eclipse.org/m2e) 
+and the m2eclipse-tycho plugin (https://github.com/tesla/m2eclipse-tycho/). Update sites to install these plugins : 
+
+* m2e stable update site : http://download.eclipse.org/technology/m2e/releases/
+* m2eclipse-tycho dev update site : http://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.7.0/N/0.7.0.201309291400/
+
 ## Usage
 
 ### Configure the plugin
@@ -76,21 +93,6 @@ The auto-completion is the most liked what the most user look for in any text ed
 
  
 
-## How to build from code source. 
-
-This project is built using Eclipse Tycho (https://www.eclipse.org/tycho/) and requires at least maven 3.0 (http://maven.apache.org/download.html) to be built via CLI. 
-
-1. fork the code source  `git clone https://github.com/eljoujat/eclipseimpexeditor.git` 
-2. cd eclipseimpexeditor
-3. mvn clean package 
-
-The first run will take quite a while since maven will download all the required dependencies in order to build everything.
-
-In order to use the generated eclipse plugins in Eclipse, you will need m2e (https://www.eclipse.org/m2e) 
-and the m2eclipse-tycho plugin (https://github.com/tesla/m2eclipse-tycho/). Update sites to install these plugins : 
-
-* m2e stable update site : http://download.eclipse.org/technology/m2e/releases/
-* m2eclipse-tycho dev update site : http://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.7.0/N/0.7.0.201309291400/
 
 
 ## What next: 
