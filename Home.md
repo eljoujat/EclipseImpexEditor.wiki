@@ -47,7 +47,8 @@ Configure the connection with hybris, to execute and validate the Impex with any
 
 ### Indexing Schema and Validating Impex
 
-After you configured the URL and credentials for your (local) hybris instance, please index the schema data by right clicking on any impex file and going to the impex plugin submenu > Refresh Model.
+After you configured the URL and credentials for your (local) hybris instance, please index the schema data by right clicking on any impex file and going to the **Impex Editor > Refresh Impex Data Model**.
+At this point the impex plugin will cache the schema from your configured hybris instance and you can use the autocomplete. After it its not necessary to have the hybris instance running unless you have a change in your schema and want update it.
 
 
 
