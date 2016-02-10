@@ -33,19 +33,21 @@ Hybris Impex Editor adds support to Impex language by providing features like:
 
 ## Usage
 
-### Configure the plugin in eclipse preferences
+### Configure the plugin
 
-Search for "Impex" in the settings and you will find the plugin configuraiton page.
+Search for "Impex" in the eclipse settings and you will find the plugin configuraiton page.
 
-It's possible to customize the feel and look of the Impex file:
-
-![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_1.png) 
-
-And you can configure the connection with hybris, to execute and validate the Impex with any running instance of hybris!
+Configure the connection with hybris, to execute and validate the Impex with any running instance of hybris. In the back ground the plugin will fetch your hybris models schema one time. The plugin works by using the HAC functionality and you dont need any additional extensions.
 
 ![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_2.png) 
 
-### Indexing and updating model
+You can as well customize the look and feel of your syntax coloring.
+
+![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_1.png) 
+
+
+
+### Indexing Schema and Validating Impex
 
 After you configured the URL and credentials for your (local) hybris instance, please index the schema data by right clicking on any impex file and going to the impex plugin submenu > Refresh Model.
 
