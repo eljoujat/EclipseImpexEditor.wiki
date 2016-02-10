@@ -27,11 +27,12 @@ Hybris Impex Editor adds support to Impex language by providing features like:
 
 ### Manual installation 
 
-1.Got to https://github.com/eljoujat/eclipseimpexeditor/releases .
-2. fetch the latest release jar file .
-3 . Put the file into dropins folder and restart eclipse .
+1. Go to https://github.com/eljoujat/eclipseimpexeditor/releases
+2. Fetch all the latest release jar files
+3. Put the file into dropins (e.g. /opt/eclipse/dropins) folder and restart eclipse
 
 ## Usage
+
 
 ### Syntax highlighting
 
