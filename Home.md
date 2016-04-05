@@ -103,11 +103,12 @@ The plugin allows formatting the Impex file to a nice and more structured format
 
 Features I'm working on are: 
 
+- [x] Formatting
 - [ ] Validate the impex with error markers
 - [ ] Execute the impex
 - [ ] Hyperlink features to easily locate where an Item is already valued from the same impex
 - [ ] Find usage Features, find all usage for the selected defined and selected item
-- [x] Formatting
+
 
 
 ## Other existing plugins for Hybris
