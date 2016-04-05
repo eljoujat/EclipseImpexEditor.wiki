@@ -96,7 +96,7 @@ The auto-completion is the most liked what the most user look for in any text ed
 
 The plugin allows formatting the Impex file to a nice and more structured format so it becomes more readable and easy to change .
 
-![Formatting Snapshot](http://eljoujat.github.io/images/impex/impex-formatter.gif) 
+![Formatting Snapshot](http://eljoujat.github.io/images/impex-formatter.gif) 
 
 
 ## What next: 
