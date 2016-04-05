@@ -33,9 +33,9 @@ Hybris Impex Editor adds support to Impex language by providing features like:
 
 
 ### Building from Source 
-Finally if you want to contribute or analyze the plugin you can build it from source.
+Finally, if you want to contribute or analyze the plugin you can build it from source.
 
-This project is built using Eclipse Tycho (https://www.eclipse.org/tycho/) and requires at least maven 3.0 (http://maven.apache.org/download.html) to be built via CLI. 
+This project is built using Eclipse Tycho (https://www.eclipse.org/tycho/) and requires, at least, maven 3.0 (http://maven.apache.org/download.html) to be built via CLI. 
 
 1. fork the code source  `git clone https://github.com/eljoujat/eclipseimpexeditor.git` 
 2. cd eclipseimpexeditor
@@ -53,11 +53,11 @@ and the m2eclipse-tycho plugin (https://github.com/tesla/m2eclipse-tycho/). Upda
 
 ### Configure the plugin
 
-Search for "Impex" in the eclipse settings and you will find the plugin configuraiton page.
+Search for "Impex" in the eclipse settings and you will find the plugin configuration page.
 
-Configure the connection with hybris, to execute and validate the Impex with any running instance of hybris. In the back ground the plugin will fetch your hybris models schema one time. The plugin works by using the HAC functionality and you dont need any additional extensions.
+Configure the connection with hybris, to execute and validate the Impex with any running instance of hybris. In the background, the plugin will fetch your hybris models scheme one time. The plugin works by using the HAC functionality and you don't need any additional extensions.
 
-**Important: please use no https and no domain mapping for now. If you have your hybris URL configured with https and some custom domain mapping, just use the localhost domain and the right port (e.g. 9001).** First verify you can clearly open the url in the browser and can login with the same credentials you use in the plugin. Customize the colors for the impex systax as you need them.
+**Important: please use no https and no domain mapping for now. If you have your hybris URL configured with https and some custom domain mapping, just use the localhost domain and the right port (e.g. 9001).** First, verify you can clearly open the url in the browser and can login with the same credentials you use in the plugin. Customize the colors for the impex syntax as you need them.
 
 ![Preference Snapshot](http://eljoujat.github.io/images/impex/perferences_2.png) 
 
@@ -66,7 +66,7 @@ Configure the connection with hybris, to execute and validate the Impex with any
 ### Indexing Schema and Validating Impex
 
 After you configured the URL and credentials for your (local) hybris instance, please index the schema data by right clicking on any impex file and going to the **Impex Editor > Refresh Impex Data Model**.
-At this point the impex plugin will cache the schema from your configured hybris instance and you can use the auto complete. After it its not necessary to have the hybris instance running unless you have a change in your schema and want update it.
+At this point, the impex plugin will cache the schema from your configured hybris instance and you can use the auto-complete. After it it's not necessary to have the hybris instance running unless you have a change in your schema and want to update it.
 
 
 
@@ -87,12 +87,18 @@ After :
 
 ### Autocompletion
 
-The auto-completion is the most liked what the most user look for in any text editor since I have stored the data definition, this feature was easy to implement as well. **The auto complete even recognizes single attributes of each model type you are working on.**
+The auto-completion is the most liked what the most user look for in any text editor since I have stored the data definition, this feature was easy to implement as well. **The autocomplete even recognizes single attributes of each model type you are working on.**
 
 ![Preference Snapshot](http://eljoujat.github.io/images/impex/autosuggest.png) 
 
 
- 
+### Formatting
+
+The plugin allows formatting the Impex file to a nice and more structured format so it becomes more readable and easy to change .
+
+![Formatting Snapshot](http://eljoujat.github.io/images/impex/impex-formatter.gif) 
+
+
 ## What next: 
 
 Features I'm working on are: 
@@ -101,7 +107,7 @@ Features I'm working on are:
 - Execute the impex
 - Hyperlink features to easily locate where an Item is already valued from the same impex
 - Find usage Features, find all usage for the selected defined and selected item
-- Formatting
+- ~~Formatting~~
 
 
 ## Other existing plugins for Hybris
