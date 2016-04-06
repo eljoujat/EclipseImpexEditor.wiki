@@ -89,7 +89,7 @@ After :
 
 The auto-completion is the most liked what the most user look for in any text editor since I have stored the data definition, this feature was easy to implement as well. **The autocomplete even recognizes single attributes of each model type you are working on.**
 
-![Preference Snapshot](http://eljoujat.github.io/images/impex/autosuggest.png) 
+![Autosuggest Snapshot](http://eljoujat.github.io/images/impex/autosuggest.png) 
 
 
 ### Formatting
