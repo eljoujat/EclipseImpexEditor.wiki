@@ -112,5 +112,5 @@ Features I'm working on:
 
 
 ## Other existing plugins for Hybris
-
-0. https://github.com/ShahnazK/hylips (abandoned?)
+- Official version supported by SAP :https://github.com/SAP/hybris-commerce-eclipse-plugin 
+- https://github.com/ShahnazK/hylips (abandoned?)
